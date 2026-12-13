@@ -1,4 +1,5 @@
-![banner](Bannière LinkedIn — version serif@2x (2).png)
+![banner](<Bannière LinkedIn — version serif@2x (2).png>)
+
 # Hi, I'm Axel 👋
 
 ![Profile views](https://komarev.com/ghpvc/?username=ibraimoskiaxel&color=555555)
