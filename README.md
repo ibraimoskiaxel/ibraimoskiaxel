@@ -1,6 +1,6 @@
 # Hi, I'm Axel 👋
 
-![Profile views](https://komarev.com/ghpvc/?username=ibraimoski&color=555555)
+![Profile views](https://komarev.com/ghpvc/?username=ibraimoskiaxel&color=555555)
 
 ## About
 
