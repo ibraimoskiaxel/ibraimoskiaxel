@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Axel 👋
 
-<!--
-**ibraimoski/ibraimoski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Profile views](https://komarev.com/ghpvc/?username=ibraimoski&color=555555)
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Engineering student at **IMT Nord Europe**, after CPGE MPSI/MP at Lycée Henri Wallon (Valenciennes) and Lycée Condorcet (Paris).
+
+- 🧮 Strong background in algorithms from prep school
+- 🌍 French, Albanian (C2), English (TOEIC 975/990)
+- 💼 Looking for a 3–4 month internship starting May 2027
+
+## Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![OCaml](https://img.shields.io/badge/OCaml-EC6813?logo=ocaml&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
